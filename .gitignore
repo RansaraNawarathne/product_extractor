@@ -1,0 +1,4 @@
+.env
+__pycache__/
+.adk/
+math_tutor_agent/
